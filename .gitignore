@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Build output
+build/
+dist/
+release/
+*.spec
+*.egg-info/
+frontend/.screens/
+
+# Portable mode marker and data beside the repo (when testing portable mode from source)
+portable.txt
+NachtKit-data/
+
+# Local scratch and private project notes
+.pytest-tmp/
+docs/
+*.log
+.DS_Store
+Thumbs.db
