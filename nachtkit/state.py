@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any
 
 APP_NAME = "NachtKit"
-APP_VERSION = "2026.12.24_23.29"
+APP_VERSION = "2026.12.25_08.00"
 PORTABLE_MARKER = "portable.txt"
 
 DEFAULT_TUNING: dict[str, Any] = {

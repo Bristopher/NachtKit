@@ -1,7 +1,7 @@
 {
   "name": "nachtkit-frontend",
   "private": true,
-  "version": "2026.12.24_23.29",
+  "version": "2026.12.25_08.00",
   "type": "module",
   "scripts": {
     "dev": "vite",
